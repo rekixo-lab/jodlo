@@ -53,7 +53,7 @@ test("local SQLite backup restores authorization, receipts and dead letters", as
       .run(hiddenItem.id);
 
     // New D1 receipt state is part of a real local backup/restore too, not a
-    // fictional in-memory success counter or imported Finworkar push record.
+    // fictional in-memory success counter or imported legacy push record.
     const delivery=makeD1NotificationReceiptStore(adapter,()=>1_800_000_000_000);
     const claim=await delivery.acquire("event-backup-synthetic-0001");
     assert.equal(claim.state,"acquired");

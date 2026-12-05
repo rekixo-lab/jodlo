@@ -4,7 +4,7 @@ import {
   CALL_ATTEMPT_LIMITS, CALL_ATTEMPT_WINDOW_MS, CALL_RING_MS, evaluateCallAttempt,
 } from "../src/modules/interactions/call-admission-policy.ts";
 
-test("Finworkar attempt policy applies all three limits and resets at five minutes", () => {
+test("Call attempt policy applies all three limits and resets at five minutes", () => {
   const now = 1_800_000_000_000;
   assert.equal(CALL_RING_MS, 90_000);
   assert.deepEqual(CALL_ATTEMPT_LIMITS, {pair:8, caller:20, receiver:30});

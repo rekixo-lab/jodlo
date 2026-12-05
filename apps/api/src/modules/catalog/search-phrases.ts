@@ -3,7 +3,7 @@
  * Founder explicitly excluded Hinglish / Romanized Hindi on 2026-10-27.
  *
  * Pure category-name sentence parser. It does not translate, transcribe audio,
- * infer occupations, import legacy Finworkar vocabulary, or store query text.
+ * infer occupations, import legacy vocabulary, or store query text.
  * Keep the existing public taxonomy and parameterized SQLite matching.
  */
 const HINDI_GRAMMAR = new Set([

@@ -129,7 +129,7 @@ test("oversized export fails closed rather than returning a partial file beyond 
       "INSERT INTO worker_listings(id,worker_account_id,category_id) VALUES(?,?,?)"
     );
     // Many unique synthetic categories are used ONLY inside disposable local D1.
-    // No historical Finworkar categories or production rows are activated.
+    // No historical categories or production rows are activated.
     for (let i = 0; i < 500; i++) {
       const id = "fixture-" + i;
       cat.run(id, id, "Fixture only", "परीक्षण");

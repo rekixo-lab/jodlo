@@ -3,7 +3,7 @@ package com.rekixo.jodlo.core.network
 /**
  * A JODLO minute-pack preview contains only a server-authorized product ID
  * and a minute quantity. Money, store availability and formatted prices MUST
- * come from Google Play's live ProductDetails, not from Finworkar or JODLO API.
+ * come from Google Play's live ProductDetails, not from a legacy catalog or the JODLO API.
  *
  * This is not a purchase offer or entitlement. The server returns
  * purchasable=false until an independently reviewed checkout is activated.

@@ -107,7 +107,7 @@ export function buildLegacyReview(snapshot) {
 }
 export function loadPinnedLegacySnapshot(root=ROOT) {
   const compressed=readFileSync(join(root,
-    "docs/reference/data/finworkar-catalog-bilingual-2026-10-27.json.gz"));
+    "docs/reference/data/legacy-catalog-bilingual-2026-10-27.json.gz"));
   if(hash(compressed)!==GZ_SHA)throw Error("Reference gzip SHA mismatch");
   const raw=gunzipSync(compressed);
   if(hash(raw)!==JSON_SHA)throw Error("Reference JSON SHA mismatch");

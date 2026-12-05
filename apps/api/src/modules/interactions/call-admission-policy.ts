@@ -1,4 +1,4 @@
-/** Timing and quota policy adopted from the founder-selected Finworkar behavior. */
+/** Timing and quota policy for call admission. */
 export const CALL_RING_MS = 90_000;
 export const CALL_ATTEMPT_WINDOW_MS = 5 * 60_000;
 export const CALL_ATTEMPT_LIMITS = Object.freeze({pair: 8, caller: 20, receiver: 30});

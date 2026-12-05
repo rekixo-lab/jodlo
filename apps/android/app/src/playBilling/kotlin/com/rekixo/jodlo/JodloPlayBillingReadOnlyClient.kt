@@ -156,7 +156,7 @@ internal class JodloPlayBillingReadOnlyClient(
     }
 
     /** Google's localized, formatted money text is the sole display-price
-     * source. Never use legacy Finworkar prices or infer INR on the device.
+     * source. Never use legacy prices or infer INR on the device.
      * No backend SKU configuration means no Play query, offer or CTA. */
     internal data class LocalizedPlayOffer(
         val productId: String,
