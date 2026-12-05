@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const bytes = gunzipSync(readFileSync(join(root,
-  "docs/reference/data/finworkar-catalog-bilingual-2026-10-27.json.gz")));
+  "docs/reference/data/legacy-catalog-bilingual-2026-10-27.json.gz")));
 const source = JSON.parse(bytes.toString("utf8"));
 const proposal = JSON.parse(readFileSync(join(root,
   "docs/reference/data/jodlo-pilot-candidates-2026-10-27.json"), "utf8"));

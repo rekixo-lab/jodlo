@@ -1,6 +1,6 @@
 /**
  * Price-independent JODLO minute-pack contract, derived from the useful
- * duration sizes in Finworkar's old minute plans. Absolutely NO legacy
+ * duration sizes in the old minute plans. Absolutely NO legacy
  * Razorpay amount, discount, marketing tag, wallet or payment secret is copied.
  *
  * Product IDs are JODLO proposals to create in Play Console at FINAL setup.

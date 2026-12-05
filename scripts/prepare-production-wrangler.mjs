@@ -79,7 +79,7 @@ export function buildProductionConfig(env, baseline) {
   if (burst === verified) throw new Error("Production rate-limit namespaces must be different");
   if (env.JODLO_FINWORKAR_CF_ACCOUNT_ID &&
       accountId === requireAccountId(env.JODLO_FINWORKAR_CF_ACCOUNT_ID)) {
-    throw new Error("JODLO and the explicitly identified Finworkar account must not match");
+    throw new Error("JODLO and the explicitly identified legacy account must not match");
   }
   return {
     name: baseline.name,

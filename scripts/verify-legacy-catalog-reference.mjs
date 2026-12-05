@@ -1,6 +1,6 @@
 /**
  * Read-only, zero-dependency integrity check for the founder-supplied historical
- * Finworkar public catalog snapshot stored in JODLO.
+ * public catalog snapshot stored in JODLO.
  *
  * This file is never imported into the API, seeded into D1, or deployed.
  * JODLO still has ONLY Hindi and English and no automatically approved pilots.
@@ -12,7 +12,7 @@ import { resolve, dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root=resolve(dirname(fileURLToPath(import.meta.url)),"..");
-const archive=join(root,"docs/reference/data/finworkar-catalog-bilingual-2026-10-27.json.gz");
+const archive=join(root,"docs/reference/data/legacy-catalog-bilingual-2026-10-27.json.gz");
 const digest=bytes=>createHash("sha256").update(bytes).digest("hex");
 const sizes={groups:28,families:206,categories:889,services:7267};
 const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
@@ -69,7 +69,7 @@ async function main() {
   if(ids.groups.get("education-advisory")?.status!=="disabled_needs_population"||
      own(ids.groups.get("environment-utilities"),"status"))
     throw Error("Legacy group-state review evidence changed");
-  console.log("Finworkar bilingual reference verified: 28 groups, 206 families, 889 categories, 7267 services; no JODLO seed.");
+  console.log("Legacy bilingual reference verified: 28 groups, 206 families, 889 categories, 7267 services; no JODLO seed.");
 }
 
 main().catch(e=>{console.error(e.message);process.exitCode=1;});

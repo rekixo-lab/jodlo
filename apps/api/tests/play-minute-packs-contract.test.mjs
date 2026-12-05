@@ -13,7 +13,7 @@ const account="play-pack-owner";
 const bearer = token => ({Authorization:"Bearer "+token});
 const count=(db, table)=>db.prepare("SELECT COUNT(*) AS n FROM "+table).get().n;
 
-test("single price-independent Play catalog reuses the existing Finworkar minute quantities",()=>{
+test("single price-independent Play catalog reuses the existing minute quantities",()=>{
   const minutes=[5,20,50,100,300,500];
   assert.deepEqual(JODLO_PLAY_MINUTE_PACKS.map(x=>x.minutes),minutes);
   assert.deepEqual(JODLO_PLAY_MINUTE_PACKS.map(x=>x.productId),

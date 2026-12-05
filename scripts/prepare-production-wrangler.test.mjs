@@ -70,7 +70,7 @@ test("a changed Wrangler baseline or live route cannot silently inherit unsafe v
   for(const mutation of [
     {workers_dev:true},
     {preview_urls:true},
-    {name:"finworkar-api"},
+    {name:"legacy-api"},
     {main:"../private.ts"},
     {routes:["*/*"]},
     {vars:{GOOGLE_CLIENT_ID:"unreviewed"}},
@@ -89,7 +89,7 @@ test("validator rejects production route, unsafe binding, deleted limit and extr
     x=>{delete x.preview_urls;},
     x=>{x.routes=["*/*"];},
     x=>{x.vars={TOKEN:"secret"};},
-    x=>{x.name="finworkar-api";},
+    x=>{x.name="legacy-api";},
     x=>{x.d1_databases[0].database_id="00000000-0000-0000-0000-000000000001";},
     x=>{x.d1_databases[0].database_name="legacy";},
     x=>{x.d1_databases[0].migrations_dir="../unsafe";},
