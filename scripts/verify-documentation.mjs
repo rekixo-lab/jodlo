@@ -4,7 +4,7 @@ import { dirname, extname, join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const mission = "हम JODLO इसलिए बना रहे हैं ताकि यह Finworkar ऐप से बेहतर हो।\n";
+const mission = "JODLO का लक्ष्य स्थानीय ग्राहकों और वर्करों को आसानी से जोड़ना है।\n";
 const requiredRules = [
   "**Cloudflare:**",
   "**Google Play Billing**",
